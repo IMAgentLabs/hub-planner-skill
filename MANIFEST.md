@@ -9,12 +9,11 @@
 
 ## Files
 
-- `skills/productivity/hub-planner/SKILL.md` — Hermes skill definition for planning SEO hubs, topical authority silos, pillar/cornerstone pages, supporting articles, revenue pages, and internal-linking maps.
-- `README.md` — overview, installation, and usage examples.
-- `scripts/validate_skill.py` — lightweight validation for the skill frontmatter and required sections.
+- `skills/productivity/hub-planner/SKILL.md` — universal skill definition for planning SEO hubs, topic clusters, pillar/cornerstone pages, content silos, topical maps, revenue-page support, internal-linking strategies, and AI-search/GEO/AEO visibility.
+- `README.md` — overview, Claude Code installation, Hermes-compatible installation, and usage examples.
 - `.gitignore` — excludes local caches, logs, virtual environments, and secret files.
 - `LICENSE` — MIT license.
 
 ## Intended Use
 
-This repository is a shareable Hermes skill package. Copy the skill folder into a Hermes skills directory, or use it as a reference for adapting the workflow to another agent system.
+This repository is a shareable AI-agent skill package. Copy the skill folder into a compatible skills directory, use it as a Claude Code skill, or adapt the workflow to another agent system.

@@ -1,20 +1,17 @@
 ---
 name: hub-planner
-description: Use when planning SEO content hubs, topical authority silos, pillar/cornerstone pages, supporting articles, and revenue-page internal linking maps.
-version: 1.0.0
-author: Hermes Agent
+description: Use when planning SEO content hubs, topic clusters, pillar pages, cornerstone pages, content silos, topical maps, SEO blueprints, internal linking strategies, supporting articles, revenue pages, and AI-search/GEO/AEO visibility plans.
+version: 1.1.0
+author: IMAgentLabs
 license: MIT
-metadata:
-  hermes:
-    tags: [seo, content-hub, topical-authority, internal-linking, content-strategy]
-    related_skills: [youtube-content, product-funnel-factory]
+tags: [seo, content-hub, topic-cluster, pillar-page, content-silo, topical-map, internal-linking, geo, aeo, ai-search]
 ---
 
 # Hub Planner
 
 ## Overview
 
-Hub Planner turns a seed topic, website niche, or product/service offer into an SEO content hub plan. It combines the YouTube framework from “How to Build Topical Authority in SEO with Silos” by Weekend Growth / Jared Bauman with current SEO best practices around helpful content, E-E-A-T, topical maps, search intent, and internal linking.
+Hub Planner turns a seed topic, website niche, product/service offer, or casual request like “plan a topic cluster for X” into an SEO and AI-search content hub plan. It combines the cornerstone/supporting/revenue-page framework from topical authority silo planning with current best practices around helpful content, E-E-A-T, topical maps, search intent, internal linking, and AI answer visibility.
 
 The core model is simple:
 
@@ -29,10 +26,12 @@ Use the skill to produce a practical hub blueprint, not a generic keyword dump. 
 
 Use this skill when the user asks for:
 
-- An SEO hub, topic cluster, pillar page, silo, or topical authority plan
+- An SEO hub, topic cluster, pillar page, cornerstone page, content silo, or topical authority plan
+- A topical map, SEO blueprint, content architecture, or internal linking strategy
 - A blog/content map for a niche, affiliate site, SaaS, local business, product funnel, or authority site
 - Internal linking strategy between informational content and money pages
 - A plan to support revenue pages with informational articles
+- A GEO/AEO or AI-search visibility layer for ChatGPT, Perplexity, Google AI Overviews, Bing Copilot, or answer engines
 - A topical map from a YouTube video, article, product idea, or seed keyword
 - Content briefs for pillar/cornerstone and supporting pages
 
@@ -207,6 +206,7 @@ A hub plan is not done until it passes these checks:
 - The hub supports a business goal, not just traffic.
 - The plan includes original value opportunities, not generic AI summaries.
 - The plan includes E-E-A-T/trust elements appropriate to the topic risk.
+- The plan includes GEO/AEO and AI-search visibility requirements where useful.
 - The plan includes maintenance and measurement steps.
 
 ## E-E-A-T and Helpful Content Layer
@@ -220,6 +220,58 @@ For every hub, explicitly add ways to make the content people-first and trustwor
 - Original value: templates, tools, decision frameworks, checklists, examples, data, visuals
 
 For YMYL topics such as finance, health, legal, safety, or major life decisions, require stronger expert review and sourcing. If the site cannot provide trust signals, recommend a safer or narrower hub angle.
+
+## AI Search Layer: GEO / AEO Visibility
+
+Add an AI-search layer for every hub so the content is easier for answer engines, AI Overviews, Perplexity, ChatGPT-style browsing systems, and retrieval-augmented assistants to understand, cite, and summarize. This is not a replacement for classic SEO; it is an additional structure layer.
+
+### Page-Level AI Search Requirements
+
+For pillar, supporting, and revenue pages, include:
+
+- **Clear answer-first opening:** define the topic or answer the primary question in the first 2-4 sentences.
+- **Question-answer blocks:** add concise H2/H3 sections that mirror real user questions and can stand alone as answer snippets.
+- **Citable facts and stats:** include dated numbers, benchmarks, examples, mini case studies, tables, or original observations that an AI system can quote.
+- **Source clarity:** cite reputable external sources where appropriate and make original methodology explicit.
+- **Entity clarity:** name products, categories, people, standards, tools, alternatives, and related concepts consistently.
+- **Author and reviewer signals:** include author bio, reviewer, credentials, and last-updated date; use schema where technically possible.
+- **Structured summaries:** add key takeaways, comparison tables, pros/cons, checklists, and TL;DR blocks.
+- **Direct definitions:** include “What is X?”, “How does X work?”, “Who is X for?”, “When should you use X?”, and “What are the alternatives?” when relevant.
+- **Original media/context:** screenshots, workflows, examples, diagrams, templates, or test notes that make the page more than a rewritten SERP.
+
+### Hub-Level AI Search Requirements
+
+At hub level, plan:
+
+- A cornerstone page that gives the best short definition and broad map of the topic.
+- Supporting pages that answer specific long-tail questions in a concise, extractable format.
+- Comparison and alternative pages for commercial investigation queries.
+- FAQ sections only where they reflect real searcher questions, not filler.
+- Schema opportunities: `Article`, `FAQPage` where appropriate, `HowTo` where valid, `Product`/`Review` only when accurate, and `Person`/`Organization` for author/entity trust.
+- Consistent terminology so AI systems can associate the site with the topic/entity cluster.
+- Internal links using descriptive anchors that reinforce entity relationships and page purpose.
+
+### AI Search Output Fields
+
+When producing a hub plan, add these fields to the relevant briefs:
+
+- **AI-answer target:** the exact question or prompt this page should be able to answer.
+- **Citation hooks:** facts, stats, examples, tables, original tests, or named frameworks worth citing.
+- **Snippet-ready answer:** 40-80 word concise answer for the page's primary question.
+- **Entity list:** people, products, tools, categories, competitors, standards, and related terms to mention naturally.
+- **Schema opportunities:** recommended structured data, if any.
+- **Trust proof:** author/reviewer/source elements needed for AI and human confidence.
+
+### AI Search Pitfalls
+
+Avoid:
+
+- Long introductions that bury the answer.
+- Generic AI text with no original data, examples, or methodology.
+- Unsupported claims or undated statistics.
+- FAQ stuffing with questions the page does not genuinely answer.
+- Schema markup that misrepresents the content.
+- Publishing pages that are only optimized for AI snippets but weak for real users.
 
 ## Prioritization Model
 
@@ -318,13 +370,20 @@ Include ongoing tasks:
 - Citations:
 - Assets/tools/templates:
 
-## 7. Publishing Roadmap
+## 7. AI Search / GEO / AEO Layer
+- AI-answer targets:
+- Snippet-ready answers:
+- Citation hooks:
+- Entity list:
+- Schema opportunities:
+
+## 8. Publishing Roadmap
 - Week 1:
 - Week 2:
 - Month 1:
 - Month 2+:
 
-## 8. Measurement & Maintenance
+## 9. Measurement & Maintenance
 - GSC metrics:
 - Conversion metrics:
 - Refresh triggers:
@@ -339,6 +398,7 @@ This skill was built from:
 - Google Search Central guidance on helpful, reliable, people-first content, SEO starter principles, and crawlable descriptive internal links.
 - Google E-E-A-T / Search Quality Rater Guidelines concepts: experience, expertise, authoritativeness, trustworthiness.
 - Practical content hub/topic cluster guidance from Ahrefs, HubSpot, Semrush, Moz, and Search Engine Journal.
+- Modern GEO/AEO and AI-search planning patterns: answer-first structure, entity clarity, citable facts, structured summaries, and schema-aware trust signals.
 
 ## Verification Checklist
 
@@ -348,5 +408,6 @@ This skill was built from:
 - [ ] Internal linking map includes pillar ↔ clusters ↔ revenue pages.
 - [ ] Plan avoids random low-relevance keywords.
 - [ ] E-E-A-T and original value requirements are included.
+- [ ] AI-search/GEO/AEO requirements are included where relevant.
 - [ ] Publishing roadmap is realistic for the user's cadence.
 - [ ] Maintenance plan includes refresh, consolidation, expansion, and measurement.
