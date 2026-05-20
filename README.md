@@ -1,6 +1,6 @@
 # Hub Planner Skill
 
-Hub Planner is a shareable Hermes skill for planning SEO content hubs, topical authority silos, pillar/cornerstone pages, supporting articles, revenue pages, and internal-linking maps.
+Hub Planner is a agent skill for planning SEO content hubs, topical authority silos, pillar/cornerstone pages, supporting articles, revenue pages, and internal-linking maps.
 
 It is designed for content strategists, SEO operators, affiliate site builders, SaaS teams, local businesses, and product teams that need a practical hub blueprint instead of a generic keyword list.
 
